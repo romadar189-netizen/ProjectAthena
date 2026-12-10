@@ -1,0 +1,6 @@
+
+# data/python_basics.txt
+
+Python is a high-level programming language.
+Python supports object-oriented programming.
+PyTorch is a machine learning framework based on Python.

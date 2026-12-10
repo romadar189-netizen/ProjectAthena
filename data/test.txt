@@ -1,0 +1,2 @@
+Athena is an AI assistant.
+It uses RAG to retrieve information from documents.

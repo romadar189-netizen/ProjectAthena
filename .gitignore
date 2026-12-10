@@ -1,0 +1,66 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Models and weights
+models/
+*.gguf
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# Build artifacts
+dist/
+build/
+frontend/dist/
+*.spec
+
+# llama.cpp
+llama.cpp/
+
+# Python tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# RAG generated data
+rag/storage/*.npy

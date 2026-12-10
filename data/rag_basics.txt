@@ -1,0 +1,6 @@
+
+# data/rag_basics.txt
+
+RAG stands for Retrieval-Augmented Generation.
+RAG retrieves relevant information from external documents.
+Retrieved information is added to the language model context.
